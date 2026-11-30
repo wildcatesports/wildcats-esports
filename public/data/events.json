@@ -344,6 +344,28 @@
         "/images/events/IMG_2920.JPG",
         "/images/events/IMG_2956.JPG"
       ]
+    },
+    {
+      "id": "friendsgiving-2026",
+      "title": "Friendsgiving 2026",
+      "date": "2026-11-28",
+      "dateDisplay": "November 28, 2026",
+      "location": "Rob's Place",
+      "description": "We held our own Friendsgiving and despite all the earthquakes, we had a great time. Everyone brought their own dishes and we ate ourselves into a food coma. We played Uno, Monopoly, and tested our gymnastics skills. David also held mini competitions in Mario Kart, Avicii Invector, and MK. We're so thankful for all of you guys and the community we've built.",
+      "status": "past",
+      "badgeClass": "badge-past",
+      "badgeText": "Past Event",
+      "dateColor": "text-energy-yellow",
+      "image": "/images/events/friendsgiving.png",
+      "imageAlt": "Friendsgiving 2026",
+      "galleryId": "friendsgiving-2026",
+      "gallery": [
+        "/images/events/friendsgiving.png",
+        "/images/events/IMG_4082.JPG",
+        "/images/events/IMG_3022.JPG",
+        "/images/events/IMG_3032.JPG",
+        "/images/events/IMG_3016.jpg"
+      ]
     }
   ]
 }
